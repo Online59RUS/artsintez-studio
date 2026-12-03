@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320"><defs><g id="house">
+<path fill="currentColor" d="M0 64 58 8l61 57v109H0Z"/>
+<path fill="#422c67" opacity=".23" d="m119 64 46-22v108l-46 24Z"/>
+<path fill="currentColor" d="m119 64 46-22v108l-46 24Z" opacity=".57"/>
+<path fill="#fdf2e3" d="m-9 64 65-68 48-18 67 63-52 27L57 13 0 72Z"/>
+<path fill="#e1cce3" d="m56-4 48-18 67 63-52 27Z"/>
+<path d="M20 97h27v34H20zM70 97h27v34H70zM48 51h20v22H48z" fill="#ffd68b" stroke="#fff1d2" stroke-width="4"/>
+<path d="M33 97v34m50-34v34M20 114h27m23 0h27" fill="none" stroke="#ab734e" stroke-width="2"/>
+<path d="M49 174v-25a10 10 0 0 1 20 0v25" fill="#503d69"/>
+</g></defs><rect width="480" height="320" fill="#e3d4ee"/><circle cx="240" cy="140" r="109" fill="#fff8ec" opacity=".5"/><path d="M0 269q209-31 480 0v51H0Z" fill="#fff7ec" opacity=".65"/><ellipse cx="240" cy="273" rx="139" ry="15" fill="#6a447b" opacity=".12"/><g color="#9b76b4"><use href="#house" transform="translate(81 146) scale(0.66)"/></g><g color="#845fa2"><use href="#house" transform="translate(187 79) scale(1.04)"/></g><g color="#b686ae"><use href="#house" transform="translate(308 153) scale(0.64)"/></g></svg>

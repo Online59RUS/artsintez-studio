@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 1500">
+  <defs>
+    <linearGradient id="fir" x2="1" y2="1">
+      <stop stop-color="#487964"/>
+      <stop offset="1" stop-color="#174e47"/>
+    </linearGradient>
+    <linearGradient id="gold" x2="1" y2="1">
+      <stop stop-color="#fff5c3"/>
+      <stop offset="1" stop-color="#d89640"/>
+    </linearGradient>
+    <g id="bauble">
+      <path d="M0-29v12" fill="none" stroke="#f8dda6" stroke-width="2"/>
+      <rect x="-5" y="-17" width="10" height="7" rx="2" fill="#dca860"/>
+      <circle r="13" fill="currentColor"/>
+      <path d="M-8 2q-2-6 4-9" fill="none" stroke="#fff4e8" stroke-linecap="round" stroke-width="2"/>
+    </g>
+    <g id="gift">
+      <rect x="4" y="12" width="86" height="58" rx="4" fill="currentColor"/>
+      <path d="M0 10h94v16H0z" fill="currentColor" stroke="#673963" stroke-opacity=".22"/>
+      <path d="M42 10h10v60H42z" fill="#fbe0a4"/>
+      <path d="M47 10C11 9 23-19 47 10c22-29 36-1 0 0Z" fill="none" stroke="#fbe0a4" stroke-width="5"/>
+    </g>
+  </defs>
+  <ellipse cx="388" cy="1426" rx="341" ry="40" fill="#b9a2c9" opacity=".45"/>
+  <path d="M348 1120h67l14 288h-96z" fill="#8a5d50"/>
+  <g fill="url(#fir)" stroke="#214c43" stroke-opacity=".4" stroke-width="2">
+    <path d="M380 425Q282 834 19 1240q79 27 159-4-10 33-27 56 119 27 229-5 110 32 229 5-17-23-27-56 80 31 159 4Q478 834 380 425Z"/>
+    <path d="M380 302Q310 619 66 1015q69 24 146-13-11 38-27 55 95 25 195-9 100 34 195 9-16-17-27-55 77 37 146 13Q450 619 380 302Z"/>
+    <path d="M380 203Q313 493 113 791q67 23 128-7-8 28-21 49 90 23 160-9 70 32 160 9-13-21-21-49 61 30 128 7Q447 493 380 203Z"/>
+    <path d="M380 124Q333 366 184 573q57 18 105-9-5 23-16 41 58 13 107-8 49 21 107 8-11-18-16-41 48 27 105 9Q427 366 380 124Z"/>
+    <path d="M380 93q-44 168-138 295 39 15 79-2-6 14-13 25 38 8 72-10 34 18 72 10-7-11-13-25 40 17 79 2Q424 261 380 93Z"/>
+  </g>
+  <g fill="none" stroke="#ffdfa1" stroke-width="5" stroke-linecap="round">
+    <path d="M306 289q70 44 159-21M245 493q133 68 266-34M181 720q197 77 396-49M126 928q243 103 509-54M64 1159q307 114 630-58"/>
+  </g>
+  <g color="#edabc2">
+    <use href="#bauble" x="331" y="330"/><use href="#bauble" x="471" y="548"/>
+    <use href="#bauble" x="259" y="663"/><use href="#bauble" x="506" y="845"/>
+    <use href="#bauble" x="192" y="1024"/><use href="#bauble" x="564" y="1172"/>
+  </g>
+  <g color="#f0c77b">
+    <use href="#bauble" x="420" y="369"/><use href="#bauble" x="313" y="551"/>
+    <use href="#bauble" x="496" y="723"/><use href="#bauble" x="298" y="881"/>
+    <use href="#bauble" x="418" y="1010"/><use href="#bauble" x="339" y="1188"/>
+  </g>
+  <g color="#c6a9ec">
+    <use href="#bauble" x="378" y="296"/><use href="#bauble" x="377" y="463"/>
+    <use href="#bauble" x="399" y="695"/><use href="#bauble" x="207" y="806"/>
+    <use href="#bauble" x="586" y="973"/><use href="#bauble" x="105" y="1175"/>
+  </g>
+  <path d="m380 44 13 28 31 4-23 22 6 31-27-15-27 15 6-31-23-22 31-4z" fill="url(#gold)" stroke="#c58d47" stroke-width="3"/>
+  <use href="#gift" x="104" y="1336" color="#a76b9f" transform="rotate(-7 151 1371)"/>
+  <use href="#gift" x="206" y="1362" color="#bf747e"/>
+  <use href="#gift" x="314" y="1342" color="#76548f" transform="rotate(5 360 1375)"/>
+  <use href="#gift" x="459" y="1359" color="#9b689e"/>
+  <use href="#gift" x="559" y="1330" color="#bc778c" transform="rotate(8 605 1365)"/>
+</svg>

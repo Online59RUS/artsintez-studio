@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="320" viewBox="0 0 480 320"><defs><g id="tree">
+<path d="M-9 202h18v27H-9z" fill="#9c664d"/>
+<path d="M0 0-48 83h21l-47 65h33l-55 56q96 26 192 0l-55-56h33L27 83h21Z" fill="#3c7062"/>
+<path d="M0 0 0 220Q48 217 96 204l-55-56h33L27 83h21Z" fill="#28584e"/>
+<path d="M-39 76q41 18 70-12m-84 69q59 18 100-20m-111 71q80 26 126-20" fill="none" stroke="#f4cc83" stroke-width="3"/>
+<path d="m0-30 6 13 14 2-10 10 2 14L0 2l-12 7 2-14-10-10 14-2Z" fill="#ffe2a1"/>
+<circle cx="-24" cy="69" r="6" fill="#edb4b1"/><circle cx="19" cy="99" r="6" fill="#ffd38d"/><circle cx="-38" cy="123" r="6" fill="#c6a9e3"/><circle cx="39" cy="144" r="7" fill="#edb4b1"/><circle cx="-51" cy="169" r="7" fill="#ffd38d"/><circle cx="8" cy="187" r="7" fill="#c6a9e3"/><circle cx="63" cy="191" r="6" fill="#ffd38d"/>
+</g></defs><rect width="480" height="320" fill="#ddd1eb"/><circle cx="240" cy="140" r="109" fill="#fff8ec" opacity=".5"/><path d="M0 269q209-31 480 0v51H0Z" fill="#fff7ec" opacity=".65"/><ellipse cx="240" cy="273" rx="139" ry="15" fill="#6a447b" opacity=".12"/><use href="#tree" transform="translate(240 64) scale(0.91)"/></svg>

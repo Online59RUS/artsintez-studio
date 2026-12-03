@@ -18,6 +18,8 @@
       content="Детская студия дизайна и архитектуры для детей в Екатеринбурге. Запись на пробное занятие."
     />
     <link rel="stylesheet" href="./css/styles.css" />
+    <!-- Remove this link to restore the regular homepage. -->
+    <link rel="stylesheet" href="./css/new-year.css" />
 
     <!-- Favicons -->
     <link rel="icon" href="/img/favicon/favicon.ico" sizes="any" />
@@ -99,6 +101,7 @@
           <div class="hero__content">
             <div class="badge">Екатеринбург • 2-17 лет</div>
 
+            <p class="new-year-greeting" hidden>С Новым 2027 годом!</p>
             <h1 class="hero__title">ДЕТСКАЯ СТУДИЯ ДИЗАЙНА</h1>
             <p class="hero__text">
               Детская студия дизайна <strong>«АртСинтез»</strong> — это место,
@@ -128,6 +131,10 @@
             </div>
           </div>
 
+          <figure class="new-year-scene" hidden aria-hidden="true">
+            <img src="./img/new-year/winter-village.svg" alt="" width="720" height="520" />
+            <span class="new-year-snow"></span>
+          </figure>
           <div class="hero__visual">
             <div class="card">
               <div class="card__top">
@@ -162,12 +169,14 @@
       <section class="section video-section">
         <div class="container">
           <h2 class="video-title">
-            Дизайн и архитектура для детей - как это выглядит на практике
+            Новогоднее видео студии АртСинтез
           </h2>
 
           <div class="video-wrapper">
+            <!-- Regular homepage video: https://vkvideo.ru/video_ext.php?oid=-235767733&id=456239018&hash=9365717df7d6ac73&hd=3 -->
             <iframe
-              src="https://vkvideo.ru/video_ext.php?oid=-235767733&id=456239018&hash=9365717df7d6ac73&hd=3"
+              src="https://vk.ru/video_ext.php?oid=-235767733&amp;id=456239027&amp;hd=3"
+              title="Новогоднее видео студии АртСинтез"
               allow="
                 autoplay;
                 encrypted-media;
@@ -180,6 +189,7 @@
             >
             </iframe>
           </div>
+          <p><a href="https://vkvideo.ru/video-235767733_456239027?list=ln-WXXA56uczqMmhmKmF2">Смотреть в VK Видео</a></p>
         </div>
       </section>
 
@@ -221,6 +231,43 @@
               <p class="p-card__text">
                 Проектирование, стили, самостоятельность и портфолио работ.
               </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section new-year-ideas" id="new-year-ideas" hidden>
+        <div class="container">
+          <h2 class="section__title">Идеи для новогоднего творчества</h2>
+          <p class="section__subtitle">Авторские иллюстрации для вдохновения и домашних поделок.</p>
+          <div class="new-year-ideas__grid">
+            <article class="new-year-idea">
+              <img src="./img/new-year/houses.svg" alt="" width="480" height="320" loading="lazy" />
+              <div class="new-year-idea__body">
+                <h3>Бумажные домики</h3>
+                <p>Сложите из картона маленькую улицу с узорными крышами и тёплыми окнами.</p>
+              </div>
+            </article>
+            <article class="new-year-idea">
+              <img src="./img/new-year/wreath.svg" alt="" width="480" height="320" loading="lazy" />
+              <div class="new-year-idea__body">
+                <h3>Новогодний венок</h3>
+                <p>Вырежьте бумажные веточки и соберите их вокруг картонного кольца.</p>
+              </div>
+            </article>
+            <article class="new-year-idea">
+              <img src="./img/new-year/tree.svg" alt="" width="480" height="320" loading="lazy" />
+              <div class="new-year-idea__body">
+                <h3>Ёлочка из бумаги</h3>
+                <p>Сложите ярусы гармошкой и украсьте ёлочку звёздами из фольги.</p>
+              </div>
+            </article>
+            <article class="new-year-idea">
+              <img src="./img/new-year/snowman.svg" alt="" width="480" height="320" loading="lazy" />
+              <div class="new-year-idea__body">
+                <h3>Снеговик</h3>
+                <p>Соберите фигурку из бумажных шаров и добавьте цветной шарф.</p>
+              </div>
             </article>
           </div>
         </div>
@@ -716,5 +763,6 @@
     <script src="./js/pricing-data.js"></script>
     <script src="./js/pricing-render.js"></script>
     <script src="./js/script.js" defer></script>
+    <script src="./js/new-year.js" defer></script>
   </body>
 </html>
